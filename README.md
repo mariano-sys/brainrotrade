@@ -1,0 +1,2 @@
+# brainrotrade
+para tradear
